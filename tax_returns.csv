@@ -1,0 +1,7 @@
+return_id,filing_year,state,filing_status,agi,has_w2,has_k1,has_1099,start_ts,status
+TX-3001,2025,AZ,Single,55000,1,0,0,1706000000,processing
+TX-3002,2025,CA,Married,120000,1,1,0,0,queued
+TX-3003,2025,TX,Single,NaN,0,0,0,1705990000,processing
+TX-3004,2025,NY,Single,42000,1,0,0,1705980000,processing
+TX-3004,2025,NY,Single,42000,1,0,0,1705980000,processing
+TX-3005,2025,FL,Single,,0,0,0,0,queued
